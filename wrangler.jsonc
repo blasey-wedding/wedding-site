@@ -34,8 +34,8 @@
     "EMAIL_FROM": "Blake & Casey <rsvp@blaseywedding.com>",
     "EMAIL_REPLY_TO": "blaseywedding@gmail.com",
     // Filled in once Cloudflare Access protects /admin (see LAUNCH-CHECKLIST.md)
-    "ACCESS_TEAM_DOMAIN": "",
-    "ACCESS_AUD": ""
+    "ACCESS_TEAM_DOMAIN": "https://blaseywedding.cloudflareaccess.com",
+    "ACCESS_AUD": "7312cfce90efec1ee19309f3751592fb971f2f9eefb85af5714f80346f76f9e0"
   },
   // Settings for branch previews (Cloudflare runs `wrangler preview` for
   // non-main branches, which requires this block). Previews use their OWN
@@ -52,8 +52,8 @@
       "TURNSTILE_SITE_KEY": "1x00000000000000000000AA",
       "EMAIL_FROM": "Blake & Casey <rsvp@blaseywedding.com>",
       "EMAIL_REPLY_TO": "blaseywedding@gmail.com",
-      "ACCESS_TEAM_DOMAIN": "",
-      "ACCESS_AUD": ""
+      "ACCESS_TEAM_DOMAIN": "https://blaseywedding.cloudflareaccess.com",
+      "ACCESS_AUD": "7312cfce90efec1ee19309f3751592fb971f2f9eefb85af5714f80346f76f9e0"
     },
     "d1_databases": [
       {
