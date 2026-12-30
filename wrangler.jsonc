@@ -30,7 +30,7 @@
     "RSVP_OPENS": "2027-02-01T00:00:00-05:00",
     "RSVP_DEADLINE": "2027-07-24T23:59:59-04:00",
     // Cloudflare's always-pass TEST key. Replace with the real site key at launch.
-    "TURNSTILE_SITE_KEY": "1x00000000000000000000AA",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAHJk-Zo-o-v5Jks5",
     "EMAIL_FROM": "Blake & Casey <rsvp@blaseywedding.com>",
     "EMAIL_REPLY_TO": "blaseywedding@gmail.com",
     // Filled in once Cloudflare Access protects /admin (see LAUNCH-CHECKLIST.md)
